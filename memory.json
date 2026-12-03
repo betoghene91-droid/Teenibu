@@ -2,8 +2,6 @@
  "S": {
   "offset": 869952414,
   "seen": {
-   "AVdBuhFGdtcjKmUs6imJzMMvhh1Towqa58Sy559Cpump": 1795095600762,
-   "4vTpWY2qAhsHW7RzqtmpJ4Yd7u1JpGgFYrWjdi2eiJBh": 1795095600999,
    "8Gq4fCJ6XrEn1Z3gVCo9VDYtLTkrXFhYZJ2FuC21pump": 1795124855200,
    "C78NxiraTL3DY8cX4je7Sgquh9KAUJeoS42nk9EeEwh2": 1795124855556,
    "CTbWA1rbhiMeCs1C8NwvRkuVHJRyVANja6kbUn7aoSpu": 1795170514761,
@@ -36,7 +34,6 @@
    "CCCppFBm3QHLR72Ku5sP6vZYeAjtByFuFndDBybwSbgT": 1796093387924
   },
   "seenDev": {
-   "0x5fa726fa6393ef9fff06331315ecb5e72a93c38a": 1795023074623,
    "0x7f0af0c38382f37a16fd1b3656798538b7d3b537": 1795200209944,
    "0x1c03567a6e380c67e9c5b606ffe50be5eb199795": 1795245251274,
    "0xd6504fc359c96c059ea04065769753a158e1bc33": 1795274570925,
@@ -17411,6 +17408,114 @@
    },
    "0xb2000000000000000000002bb0900d22b8763a01": {
     "runs": 1
+   },
+   "0x166045babdaad598dbe9fb41aa96ecf4737f0b26": {
+    "runs": 1
+   },
+   "0xa16c38df0e540e51c6ec200176e40606d8ebbd15": {
+    "runs": 1
+   },
+   "0xbedf1ef352b08ff5380ad5b13c891077b5df6777": {
+    "runs": 1
+   },
+   "0x6f45d666580c1847b48a3eed4bc08c5fd286cccc": {
+    "runs": 1
+   },
+   "0x1ad1ee59043ec9633c0f764d77617e13ef3f93dd": {
+    "runs": 1
+   },
+   "0xf4ed35b72c764ee0ffeae2b42ace6ba44538b329": {
+    "runs": 1
+   },
+   "0x0a13c6fa07e78139e855b6a82da530cc7501e801": {
+    "runs": 1
+   },
+   "0xafaffac3b6c2a17b3ed5a246f73fcf36f4030777": {
+    "runs": 1
+   },
+   "0x130903bc8c7202584885d505ef52c3de15e230d0": {
+    "runs": 1
+   },
+   "0xb2000000000000000000007ff993b55e94db1d77": {
+    "runs": 1
+   },
+   "0x21839cdf639fe329a896a4bbd56a92ee0d3da127": {
+    "runs": 1
+   },
+   "0x0886ef0973e542a7176dad63de56c91006af4d1c": {
+    "runs": 1
+   },
+   "0x2b0574c7e61cb00faffc585d29eee6f36a250777": {
+    "runs": 1
+   },
+   "0xb6183c240e6ebed4f3e9412cf67ec767b72c9b01": {
+    "runs": 1
+   },
+   "0x2998d1bb84e32ad3cf96704ad76b06e314929efa": {
+    "runs": 1
+   },
+   "0x17d0f28e47dd71dacaa4bbf2ae3a40dc967c1777": {
+    "runs": 1
+   },
+   "0xb20000000000000000000097f0c05282fb26b071": {
+    "runs": 1
+   },
+   "0x07f237f300d13820403e3bd25f6a0907cac95ef3": {
+    "runs": 1
+   },
+   "0x2edfe0c60eb435743da5f9957d10a141eefa3971": {
+    "runs": 1
+   },
+   "0x0d7dea25f35b25fee4d172a81c45c2043c786797": {
+    "runs": 1
+   },
+   "0x3734cccba4594eee713b9acf9294c81003f24dc4": {
+    "runs": 1
+   },
+   "0x26889ed4d36a716c38ed324fc659efd6059be892": {
+    "runs": 1
+   },
+   "0x040b21149928b6d6dc9f0806c4af27361c48757f": {
+    "runs": 1
+   },
+   "0x39f797e313189b4106a8b1b91b0ddb6b81656318": {
+    "runs": 1
+   },
+   "0x1b815e88eb3ebf54b06c6239fbbfe68d0a30959c": {
+    "runs": 1
+   },
+   "0x29fa003a82ef52375cfa05fe08f978d58d23aa0d": {
+    "runs": 1
+   },
+   "0x13829eb669943dc600ba338194fa7ab963579eab": {
+    "runs": 1
+   },
+   "0x1356a692d13d39cd8bd43df0b05c26c29f3897c8": {
+    "runs": 1
+   },
+   "0x17636c6ade7665287ae6c82fbd7d6355eaf3c4d0": {
+    "runs": 1
+   },
+   "0x29aec1f0623034dd1f92103c88fdf00433162911": {
+    "runs": 1
+   },
+   "0x16d8539ffdf07baed5ce27e56bb928dc1b2ca358": {
+    "runs": 1
+   },
+   "Cp9udpUDj3xZm4LnficGi2m86JxkfA8uUxwVbwoXpump": {
+    "runs": 1
+   },
+   "HyUVcNZKCXeA77mBp6TNymjXAtXN7497Grsk6apXzhAx": {
+    "runs": 1
+   },
+   "JBB6yR9EerwvewazKyRymEz3QdEUFA3dBbTJfd1JRUv6": {
+    "runs": 1
+   },
+   "4ms93ZeFSzqaE7r1UzcDd3PijX53roG4D3GotVtZpump": {
+    "runs": 1
+   },
+   "EdUnxaT7Qjk63F5hjcihcv8PQHya1zmtwmzkPwa1pump": {
+    "runs": 1
    }
   },
   "targets": {
@@ -17430,7 +17535,7 @@
   "live": false,
   "auto": false,
   "alertsToday": 0,
-  "day": "2026-12-02",
+  "day": "2026-12-03",
   "exec": {
    "enabled": false,
    "dryRun": true
