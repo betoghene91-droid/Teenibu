@@ -2,8 +2,6 @@
  "S": {
   "offset": 869952414,
   "seen": {
-   "8Gq4fCJ6XrEn1Z3gVCo9VDYtLTkrXFhYZJ2FuC21pump": 1795124855200,
-   "C78NxiraTL3DY8cX4je7Sgquh9KAUJeoS42nk9EeEwh2": 1795124855556,
    "CTbWA1rbhiMeCs1C8NwvRkuVHJRyVANja6kbUn7aoSpu": 1795170514761,
    "LcViLjSJJj5RNohsvM4XJWrvrJkeimvrXfxZv3zimyk": 1795170515186,
    "7v3k26R4Wj5YsGfD5mB4REQ3z4sk9ZKQxs3C9TZ5Fhpe": 1795170515359,
@@ -31,7 +29,8 @@
    "J2CwittTrNPJAoXNDKzEuWVs2ob57T2jR2dE6ypRDLyw": 1795833447953,
    "5VJxp8K7JS5gYNcNNMDgy1dbb2VGq9UYQNd8agdRjLTA": 1795863050013,
    "BnsAFonnbeHLf7hsefpyCXGj7ZBPA2m2u113pU9a7am": 1796007062538,
-   "CCCppFBm3QHLR72Ku5sP6vZYeAjtByFuFndDBybwSbgT": 1796093387924
+   "CCCppFBm3QHLR72Ku5sP6vZYeAjtByFuFndDBybwSbgT": 1796093387924,
+   "6XCXiWLmJ8N5cX7PtNg1f9wdzTfkamhrTy6PLaKrpump": 1796375955471
   },
   "seenDev": {
    "0x7f0af0c38382f37a16fd1b3656798538b7d3b537": 1795200209944,
@@ -48,7 +47,8 @@
    "0x39f4b761df7e8b38c0b281aad3262d8088414291": 1795833457788,
    "0x9a702857db112e1146e3c45c9209471058a7260c": 1795863060281,
    "0x346e83742f73dc4ad222717db1dd6c6e33182c3d": 1795987625771,
-   "0x5d93d1f071e197b96eef686cc97b5f31088c6e69": 1796007063044
+   "0x5d93d1f071e197b96eef686cc97b5f31088c6e69": 1796007063044,
+   "0x92b6c6abd5b628e91ddcbb2140c50ea9dfd5a559": 1796375965260
   },
   "watch": {
    "0x86f590912403bd99ce74bdcac880d26fc64b89cf": {
@@ -17516,6 +17516,27 @@
    },
    "EdUnxaT7Qjk63F5hjcihcv8PQHya1zmtwmzkPwa1pump": {
     "runs": 1
+   },
+   "0x7d9328b289611b767b93ce7d6c1df035b8924bc9": {
+    "runs": 1
+   },
+   "0xaa4ffc70330617e11787fe09743d2f0245296158": {
+    "runs": 1
+   },
+   "0xb13ced4cbb39012c0a01ef28afcb8bc5af534571": {
+    "runs": 1
+   },
+   "8euDFkBgbsV8gmgo6MbJq3iwLBQA98jjNs5nZF2un9mi": {
+    "runs": 1
+   },
+   "21M8r3cAoczkgELfQn6PXACS7Rv7ogWgHz2DaBvhkiCY": {
+    "runs": 1
+   },
+   "5roktSpJV1mv9TLDzfdfGh6EME6a4993c4xdEfjpR4sN": {
+    "runs": 1
+   },
+   "A1ms7SjwXieb8iBP7Zobv6SsAe1oTHASd3fDWYnRMPo": {
+    "runs": 1
    }
   },
   "targets": {
@@ -17535,7 +17556,7 @@
   "live": false,
   "auto": false,
   "alertsToday": 0,
-  "day": "2026-12-03",
+  "day": "2026-12-04",
   "exec": {
    "enabled": false,
    "dryRun": true
