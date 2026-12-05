@@ -2,12 +2,6 @@
  "S": {
   "offset": 869952414,
   "seen": {
-   "5KnHxq8DTZMjuxR7kEmnR9iamDoUM4xW3BD1qgCdvZEG": 1795200200624,
-   "7Qt98Aas4uq1YSRvKCkje4BTT81QNcPuCJsnmU52Q3VP": 1795220147703,
-   "FVW6mCftMaeW112bqqjjQM8N7ioBRgGxgaLdyfTkUb2G": 1795220147958,
-   "C5eS4WzWoEh9kixY7PfB5C2EyQAYRwCcLn8rBuZvAyGW": 1795220148175,
-   "A63hmz5xn6skdD38dvsPRAzjEEpVWEhcHLHx4qdFSZA1": 1795220148399,
-   "9dUXrbzXxZRmqpeyzELfG3K2b6ppuuM6jHnnY6V8BBJq": 1795220148620,
    "4fyRPNZgmS68A2EzSNRYMULMFb3pEec5rzJKbT7Dpump": 1795274560708,
    "9wqvK1B8EHPFzAtFL8JTLR4AjrAxAG616aA5UFpwCdHh": 1795274560965,
    "BZMZ9HKnh4hhrKBWCm1eHDXHi2xE3ftxXhLenARJZFw9": 1795274561199,
@@ -27,7 +21,6 @@
    "6XCXiWLmJ8N5cX7PtNg1f9wdzTfkamhrTy6PLaKrpump": 1796375955471
   },
   "seenDev": {
-   "0x7f0af0c38382f37a16fd1b3656798538b7d3b537": 1795200209944,
    "0x1c03567a6e380c67e9c5b606ffe50be5eb199795": 1795245251274,
    "0xd6504fc359c96c059ea04065769753a158e1bc33": 1795274570925,
    "0x8cac0cbd5059b47d4b47c4da835d827b1a1cf29a": 1795332806592,
@@ -17552,6 +17545,30 @@
    },
    "0x4dca9c03e9826420571b215e4726596b3ef34c1c": {
     "runs": 1
+   },
+   "0xa295818d72e029732f3f0e635f40a8128c2f7b38": {
+    "runs": 1
+   },
+   "0x91df31baf7371b35125223fd90e39837a87b852d": {
+    "runs": 1
+   },
+   "0x3b869d799b191aa2d387e78d6575a30ee63aae73": {
+    "runs": 1
+   },
+   "0xe6c5b71701b659c7e416160ce37614fce7372c01": {
+    "runs": 1
+   },
+   "0x1864268dafe01659a17e6668c3c4ea67056d4ba3": {
+    "runs": 1
+   },
+   "CxMaB5PRvTjyumTHsjJBqwzrK7k69WE5f4eQvfmdiceq": {
+    "runs": 1
+   },
+   "AMrDd9wPXcpUcV5pFJyvm8f2JnqmammD5EgkChrdpump": {
+    "runs": 1
+   },
+   "FcmTxfpuCWxXAnsZVyCuGE5PHMMpyKAnHePJUoGKpump": {
+    "runs": 1
    }
   },
   "targets": {
@@ -17571,7 +17588,7 @@
   "live": false,
   "auto": false,
   "alertsToday": 0,
-  "day": "2026-12-04",
+  "day": "2026-12-05",
   "exec": {
    "enabled": false,
    "dryRun": true
