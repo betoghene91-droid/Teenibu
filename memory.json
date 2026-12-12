@@ -2,10 +2,6 @@
  "S": {
   "offset": 869952414,
   "seen": {
-   "GWWSMCBgq1C6KzX5Uj87Z8fhnWcWGFT2LrC1norEpump": 1795833447329,
-   "8RyhBK7JDKXfyRnvc88x5XygVNJyYPNAmMWFEtenZx9d": 1795833447701,
-   "J2CwittTrNPJAoXNDKzEuWVs2ob57T2jR2dE6ypRDLyw": 1795833447953,
-   "5VJxp8K7JS5gYNcNNMDgy1dbb2VGq9UYQNd8agdRjLTA": 1795863050013,
    "BnsAFonnbeHLf7hsefpyCXGj7ZBPA2m2u113pU9a7am": 1796007062538,
    "CCCppFBm3QHLR72Ku5sP6vZYeAjtByFuFndDBybwSbgT": 1796093387924,
    "6XCXiWLmJ8N5cX7PtNg1f9wdzTfkamhrTy6PLaKrpump": 1796375955471,
@@ -21,8 +17,6 @@
    "4UXYN7cV3d6jMt55YTsrSCPm7LQgxqdkdjg1eTQopump": 1797023050461
   },
   "seenDev": {
-   "0x39f4b761df7e8b38c0b281aad3262d8088414291": 1795833457788,
-   "0x9a702857db112e1146e3c45c9209471058a7260c": 1795863060281,
    "0x346e83742f73dc4ad222717db1dd6c6e33182c3d": 1795987625771,
    "0x5d93d1f071e197b96eef686cc97b5f31088c6e69": 1796007063044,
    "0x92b6c6abd5b628e91ddcbb2140c50ea9dfd5a559": 1796375965260,
@@ -17965,6 +17959,24 @@
    },
    "BDTXFKdTALMgPwCZ5qN8xbcdge4x4hKQeGdA8cRThvNd": {
     "runs": 1
+   },
+   "0x323052fc68ca2100a34495d1df34939cb07ef777": {
+    "runs": 1
+   },
+   "0x69d14e04ad9ef807d3fb64cc9d6e06f5a7a17b9c": {
+    "runs": 1
+   },
+   "0x87668c600610f750989e71a77fb0d6f1d204f420": {
+    "runs": 1
+   },
+   "4C5wxWN9dHcQTL4gmKe4SJn8zCSN7eBWa9eWv9zwYD29": {
+    "runs": 1
+   },
+   "TrwbHYJrAjfu2AP6FNMoUPTpZ1L5hDznVU7nCZomoon": {
+    "runs": 1
+   },
+   "Hj2zhV8DRdCR4wap4KFWnMQLN8CqTuBswirQExKCefbN": {
+    "runs": 1
    }
   },
   "targets": {
@@ -17984,7 +17996,7 @@
   "live": false,
   "auto": false,
   "alertsToday": 0,
-  "day": "2026-12-11",
+  "day": "2026-12-12",
   "exec": {
    "enabled": false,
    "dryRun": true
