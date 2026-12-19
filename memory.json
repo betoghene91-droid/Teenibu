@@ -29,7 +29,8 @@
    "0xe3960b82e300895a69602aefd34f56defcaff35b": 1797372756227,
    "0x8e815681fe6620b681222924a447e4e06dbd37bd": 1797414615388,
    "0xcaf1e178df92451ffa7c03b5dbd670479331b94e": 1797491088097,
-   "0xa519988d7f41b3940b723da66f735d3dfeb99c22": 1797533970743
+   "0xa519988d7f41b3940b723da66f735d3dfeb99c22": 1797533970743,
+   "0x9cd523a69fdd3d71d6933b32b783a84e0bc6cb8a": 1797662505139
   },
   "watch": {
    "0x86f590912403bd99ce74bdcac880d26fc64b89cf": {
@@ -18531,6 +18532,27 @@
     "runs": 1
    },
    "HBadUs3SMb4L6CS3kSTPh7WF2aGiz1E7B9qEupgQeXFS": {
+    "runs": 1
+   },
+   "0x736835ea3f1d260bd2a2550cfaab85d327dc095d": {
+    "runs": 1
+   },
+   "0x63dfc68185d008b35fa2cf1d6f1075199da51e50": {
+    "runs": 1
+   },
+   "0x55f903bce247650902f11e7b5603e98c6e340c15": {
+    "runs": 1
+   },
+   "BzfwBSNehpu7UvQULUoUyoDXapBoEX4ZPxH3ujcD9Cmq": {
+    "runs": 1
+   },
+   "6StX497hFPCQ3JoCcG4CEpV6BUzPGfpgQbwqYjZ1Ywef": {
+    "runs": 1
+   },
+   "2RAx9SuEYxQ68YoFUBQ9AQPKLmXUs5iohupUw67z4Fng": {
+    "runs": 1
+   },
+   "8oG8pqE4ozaYwGbJznQensfxHnoZaAYDrq8MoC3aHiGD": {
     "runs": 1
    }
   },
