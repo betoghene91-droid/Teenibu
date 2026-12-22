@@ -18962,6 +18962,60 @@
    },
    "289KRLtLutt3HqWeHpky4mJH9RHxAEpsTkkvbktypump": {
     "runs": 1
+   },
+   "0xf6d6f6698c34058936a05397163f8cc4c149492e": {
+    "runs": 1
+   },
+   "0x0172d64b795c52f19f6e832e1e66c8d2b06b4e01": {
+    "runs": 1
+   },
+   "0xf0567fd5aa14a47b4ead8936090ab09d30f8b467": {
+    "runs": 1
+   },
+   "0x700e51891b35a6538ed88c0ef416688c8df23824": {
+    "runs": 1
+   },
+   "0x8610ab8053199863a25c000fb8621bc719c65901": {
+    "runs": 1
+   },
+   "0xac848ce79c96813a8e646ef1ecf64377782af901": {
+    "runs": 1
+   },
+   "0x1233f5edd1d31ec6dfa085044b32d5f0704ac101": {
+    "runs": 1
+   },
+   "0x8d8972c45d7eaa977db7cc0bcd59d6e56005f201": {
+    "runs": 1
+   },
+   "0xb3be6ebbc8039d8c437e1e3cd7193ee4f12d7f17": {
+    "runs": 1
+   },
+   "0x5ca37d78053099d32bb77000026bb10a2eaba022": {
+    "runs": 1
+   },
+   "0xc71e1624487c53b5dc3beee866c09a5e1125ca01": {
+    "runs": 1
+   },
+   "0x978469e39a9f0f838020757c389a242cc8f93201": {
+    "runs": 1
+   },
+   "0x5b3ba6cff7d3a71010bdd06e970f8b8ea9ea0401": {
+    "runs": 1
+   },
+   "fcTpCcf4MovypCmZAMHfDDatmqJwF3472xhwzvmea6v": {
+    "runs": 1
+   },
+   "9BqVCXjffLmJwwgg5L8BApegtPzDVjJSUDmXQP2tBPaN": {
+    "runs": 1
+   },
+   "6z4d1UPp2DMmvQ8X5KEXUyBTaM2zz2JGKa6boX7bpL3U": {
+    "runs": 1
+   },
+   "DGqhUZuW7L5iCcRoueu6Brj4BgBcRcSJoweYkuVLeQdx": {
+    "runs": 1
+   },
+   "Ft78HSYdc2ryBfj2rs5q4U96t9JU31Y5vM1KYa7ujzSJ": {
+    "runs": 1
    }
   },
   "targets": {
@@ -18981,7 +19035,7 @@
   "live": false,
   "auto": false,
   "alertsToday": 0,
-  "day": "2026-12-21",
+  "day": "2026-12-22",
   "exec": {
    "enabled": false,
    "dryRun": true
