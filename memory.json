@@ -19530,6 +19530,42 @@
    },
    "45PgESzq2YZgUgJkK5qCJk7iPMQe9fFTUJsyhFcJCX5x": {
     "runs": 1
+   },
+   "0x1aa5c07a49637dd676448f3c2325a2a4173224c0": {
+    "runs": 1
+   },
+   "0xd96a1855e70d7a35118b8e41c19c938cffae3cef": {
+    "runs": 1
+   },
+   "0x3d98159e259213419c72dcf0064d5ccc4bdff965": {
+    "runs": 1
+   },
+   "0x5d1b7943283ce972de1bdb976a957974334a6232": {
+    "runs": 1
+   },
+   "0xb2000000000000000000007662b20a34d4efdb1f": {
+    "runs": 1
+   },
+   "0x927f94a692899023cdb72164afd210aa8e061a5c": {
+    "runs": 1
+   },
+   "0x6284cdc8105bb7b1b586dedaf8266c9df895674d": {
+    "runs": 1
+   },
+   "0xdf7d48c0ab3b9deec6d6916b758a73419b4fcafa": {
+    "runs": 1
+   },
+   "0x4d5f89f8774716d975c080e6a3ec79de37844143": {
+    "runs": 1
+   },
+   "0x6630c2efccc88f46c0ceae84162149c753dea1e7": {
+    "runs": 1
+   },
+   "GZnY8CCz3RU7ak4AQeHDAUyompjyXSMctX494A7V8Hs7": {
+    "runs": 1
+   },
+   "5okVdEbKQ1nTSSWc2Fnph3LfLs7L1bVuxKac1kmpddXc": {
+    "runs": 1
    }
   },
   "targets": {
@@ -19549,7 +19585,7 @@
   "live": false,
   "auto": false,
   "alertsToday": 0,
-  "day": "2026-12-25",
+  "day": "2026-12-26",
   "exec": {
    "enabled": false,
    "dryRun": true
