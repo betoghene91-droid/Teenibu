@@ -30,7 +30,8 @@
    "2bmd1Tt8GFU9aTKxSYneR7hxgfWioquWWPARZEuLpump": 1798531811177,
    "0x9da4985d67e1d705f37584a988e326ad476afc1f": 1798561803064,
    "UsKdJp1RYjy1ceJNzkeK2YWz9ZMMbdAkCi77L5a3HFY": 1798561803595,
-   "0x4bb83257a0493ab4a49f62f12bf363b49b50564e": 1798624587359
+   "0x4bb83257a0493ab4a49f62f12bf363b49b50564e": 1798624587359,
+   "8CT7PhhfvLS5XSkVQUh4dvDtCfg2RQLPqasHyp7BWQcd": 1798686567424
   },
   "seenDev": {
    "0xcaf1e178df92451ffa7c03b5dbd670479331b94e": 1797491088097,
@@ -20138,6 +20139,33 @@
    },
    "0xa97deb5d2caab2181749674820ff6af0e2b97896": {
     "runs": 1
+   },
+   "0xfcef475713c1d31b28971706a59b8d89f7c7daae": {
+    "runs": 1
+   },
+   "0x99f931c7a1f1e58ef40a5967069c1ffc00104c57": {
+    "runs": 1
+   },
+   "0x15d0ea95ec50a081cbebbc988cafa42793a5c687": {
+    "runs": 1
+   },
+   "0x8a4016c7c030885809049491c2fb197402d987aa": {
+    "runs": 1
+   },
+   "0xdb75abd2e90b82d52901c9025052a7f6fd8c1414": {
+    "runs": 1
+   },
+   "0x3bf200b2304847f6abf3e0a0ae7b1ce0087cd6d8": {
+    "runs": 1
+   },
+   "0xb200000000000000000000f91592e938827e1afe": {
+    "runs": 1
+   },
+   "0xb20000000000000000000018c72acc2ad8ba5dbd": {
+    "runs": 1
+   },
+   "ArvHu3m8NGuFDuEUCSXzKVPBx3MVUzPGYsiNJg8NSew3": {
+    "runs": 1
    }
   },
   "targets": {
@@ -20157,7 +20185,7 @@
   "live": false,
   "auto": false,
   "alertsToday": 0,
-  "day": "2026-12-30",
+  "day": "2026-12-31",
   "exec": {
    "enabled": false,
    "dryRun": true
