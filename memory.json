@@ -20331,6 +20331,33 @@
    },
    "J68PcUtG5MF125QcGAjF11XZtM2MvMPnwRGjuJ33pump": {
     "runs": 1
+   },
+   "0x2143296f30b17cc4f1bd0eb8b8d64c4d3355f9da": {
+    "runs": 1
+   },
+   "0xc6765fa54a1c6b5c5ed59ae9df39c1730681736e": {
+    "runs": 1
+   },
+   "0x60e7bb4c88b38c659ef312ea1f9e9058aa599619": {
+    "runs": 1
+   },
+   "0x71e3b91d1ed74455d7f62f8c4e8bdd6d933d1aa5": {
+    "runs": 1
+   },
+   "0x752ebdda00165b2a849cb0134adc2f5dc504b8cf": {
+    "runs": 1
+   },
+   "0x082285b9535d31e289aeb1e4ffb8b8ee31f4037d": {
+    "runs": 1
+   },
+   "51KoWJgoYmCKts77aaHroEQbrCFzj9okQKr3UfMqz888": {
+    "runs": 1
+   },
+   "8vscM2j6WNm1jj4qiwajShzPEYrLGdXYrDRt9BWkvhe8": {
+    "runs": 1
+   },
+   "97qPmUwV4TMu1nQwuJCKRdu8VVyGMopEJBwhaQXPpump": {
+    "runs": 1
    }
   },
   "targets": {
@@ -20350,7 +20377,7 @@
   "live": false,
   "auto": false,
   "alertsToday": 0,
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "exec": {
    "enabled": false,
    "dryRun": true
